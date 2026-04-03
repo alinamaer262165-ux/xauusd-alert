@@ -30,12 +30,12 @@ TWILIO_FROM          = os.getenv("TWILIO_FROM", "+16812756400")   # Twilio trial
 YOUR_MOBILE          = os.getenv("YOUR_MOBILE", "+919057250718")  # Your number with +91
 
 SYMBOL               = "XAU/USD"      # Twelve Data format for Gold
-INTERVAL             = "1min"
+INTERVAL             = "15min"
 EMA_PERIOD           = 10
 SMA_PERIOD           = 44
 CANDLES_TO_FETCH     = 60            # fetch last 60 candles (enough for SMA44 + buffer)
-CHECK_INTERVAL       = 120           # check every 2 minutes (fits free 800 calls/day)
-COOLDOWN_SECONDS     = 180           # min gap between two calls (3 mins)
+CHECK_INTERVAL       = 600           # check every 2 minutes (fits free 800 calls/day)
+COOLDOWN_SECONDS     = 900           # min gap between two calls (3 mins)
 # ─────────────────────────────────────────────────────────
 
 twilio_client = Client(TWILIO_SID, TWILIO_AUTH_TOKEN)
